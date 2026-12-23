@@ -17,6 +17,6 @@ export default function PrivacyPolicy(){return <main><section className="pageher
 <h2>13. Children</h2><p>My Portland Wedding is not intended for children under 13, and we do not knowingly solicit personal information from children under 13.</p>
 <h2>14. Third-party sites</h2><p>The Platform may link to independent third-party websites. My Portland Wedding is not responsible for their content or privacy practices.</p>
 <h2>15. Changes to this policy</h2><p>We may update this Privacy Policy to reflect changes to the Platform, practices, service providers or applicable requirements. The current version will display its effective or last-updated date.</p>
-<h2>16. Contact</h2><p>Privacy questions or requests may be sent to <a href="mailto:hello@myportlandwedding.com">hello@myportlandwedding.com</a>.</p>
+<h2>16. Contact</h2><p>Privacy questions or requests may be sent to <a href="mailto:info@myportlandwedding.com">info@myportlandwedding.com</a>.</p>
 <p className="legalNote">Consumers should also review our <Link href="/consumer-terms">Consumer Terms of Service</Link>. See our <Link href="/terms-of-use">Terms of Use</Link> and <Link href="/vendor-terms">Vendor Terms of Service</Link>.</p>
 </article></section></main>}

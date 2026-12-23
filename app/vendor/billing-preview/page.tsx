@@ -32,6 +32,6 @@ export default function VendorBillingVisualPreview(){
    </div>
    <button className="btn light" type="button" disabled>Cancel</button>
   </div>
-  <div className={styles.help}><h2>Need help?</h2><p>For membership or billing questions, email <a href="mailto:hello@myportlandwedding.com">hello@myportlandwedding.com</a>.</p></div>
+  <div className={styles.help}><h2>Need help?</h2><p>For membership or billing questions, email <a href="mailto:info@myportlandwedding.com">info@myportlandwedding.com</a>.</p></div>
  </div></main>;
 }
